@@ -254,9 +254,9 @@ ul {
   align-self: center;
 }
 
-/*Una consulta de medios para un ancho de 320 px: dispositivos móviles*/
+/*Una consulta de medios para un ancho de 320 px: dispositivos móviles
 @media (min-width: 320px) {
-		/*Estilos para el ancho mínimo de 320px*/
+
   .produt {
     margin: 0px 0px 0px 300px;
   }
@@ -301,17 +301,18 @@ ul {
 
 }
 
-/*Una consulta de medios para un ancho de 768 px: tabletas*/
+/*Una consulta de medios para un ancho de 768 px: tabletas
 @media (min-width: 768px) {
-    /*Estilos para el ancho mínimo de 768px*/
+    /*Estilos para el ancho mínimo de 768px
 }
 
-/*Una consulta de medios para un ancho de 1200 px: escritorios*/
+/*Una consulta de medios para un ancho de 1200 px: escritorios
 @media (min-width: 1200px) {
-    /*Estilos para el ancho mínimo de 1200px*/
+    /*Estilos para el ancho mínimo de 1200px
 }
 
-/*Una consulta de medios para un ancho de 1400 px: pantallas anchas*/
+/*Una consulta de medios para un ancho de 1400 px: pantallas anchas
 @media (min-width: 1400px) {
-    /*Estilos para el ancho mínimo de 1400px*/
-}
+    /*Estilos para el ancho mínimo de 1400px
+
+}*/
